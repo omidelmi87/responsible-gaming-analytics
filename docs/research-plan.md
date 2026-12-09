@@ -1,6 +1,6 @@
 # Research Plan
 
-**Status:** Proposed research. This document does not report completed empirical results.
+**Status:** Proposed empirical research with an initial data inventory/quality-check software prototype. No empirical results are reported.
 
 ## Purpose
 
@@ -15,6 +15,8 @@ Develop reproducible quantitative methods to understand longitudinal video game 
 
 ## First module: Data inventory and descriptive engagement analysis
 
+See [Module 01 specification](module-01-data-inventory.md), [provisional data dictionary](data-dictionary.md), and [source register](source-register.md). Source rights and access must be resolved **before** real-data analysis.
+
 **Inputs (conditional on lawful, feasible access):** game metadata, dated snapshots of cumulative playtime or other permitted engagement measures, and documented public event/update dates.
 
 **Tasks:**
@@ -24,7 +26,7 @@ Develop reproducible quantitative methods to understand longitudinal video game 
 4. Compare cohorts and investigate longitudinal patterns without claiming clinical risk.
 5. Publish reproducible methods and a report with limitations and provenance.
 
-**Outputs:** data dictionary, reproducible analysis notebooks, figures, methodological notes, and a technical report. These are planned, not yet produced.
+**Outputs:** data dictionary and audit prototype are being prepared; empirical notebooks, figures, research findings, and a technical report are **planned only**.
 
 ## Methods and validation
 
@@ -36,9 +38,9 @@ Playtime, frequency, and retention do not establish *gaming disorder*. A clinica
 
 ## Milestones
 
-- **M1:** Data access and provenance audit; data dictionary and analysis specification.
-- **M2:** Reproducible descriptive engagement analysis.
-- **M3:** Longitudinal patterns and model benchmarking, if data are suitable.
-- **M4:** Design-event analysis and independent technical feedback.
+- **M1:** Data access and provenance audit; data dictionary and analysis specification (**in progress, permissions unresolved**).
+- **M2:** Reproducible descriptive engagement analysis (**planned**).
+- **M3:** Longitudinal patterns and model benchmarking if data are suitable (**planned**).
+- **M4:** Design-event analysis and independent technical feedback (**planned**).
 
 Milestones are targets, not representations of completed work.
