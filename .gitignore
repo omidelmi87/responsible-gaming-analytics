@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Research data and locally collected information
+/data/raw/
+/data/interim/
+/data/processed/
+/data/external/
+/data/private/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.sqlite
+*.db
+*.sql.gz
+*.pem
+*.key
+.env.*
+!.env.example
